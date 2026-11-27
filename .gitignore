@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+data/elephant_scripts/models/BirdNET_GLOBAL_6K_V2.4_Model/V2.4/

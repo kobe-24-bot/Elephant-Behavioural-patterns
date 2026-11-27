@@ -1,0 +1,360 @@
+Recording,Behaviour_Actual,Behaviour_Predicted,Behaviour_Correct,Distress_Actual,Distress_Predicted,Distress_Correct,Age_Actual,Age_Predicted,Age_Correct,Sex_Actual,Sex_Predicted,Sex_Correct
+opp_330_ru.wav,Nursing,Separation,False,,,,Juvenile,Sub-Adult,False,,,
+opp_332_ru.wav,Logistics,Logistics,True,,,,Adult,Adult,True,Female,Female,True
+opp_333_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_333_ru1.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_333_ru2.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_334_ru.wav,,,,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_335_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_337_ru.wav,Nursing,Nursing,True,,,,,,,,,
+opp_338_ru.wav,Separation,Logistics,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_339_ru.wav,Separation,Separation,True,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_340_ru.wav,Separation,Separation,True,Distress,Distress,True,Infant,Juvenile,False,,,
+opp_340_ru1.wav,Separation,Separation,True,Distress,Distress,True,Infant,Infant,True,,,
+opp_341_ru.wav,Competition,Nursing,False,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_341_ru1.wav,Competition,Nursing,False,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_341_ru2.wav,Competition,Competition,True,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_341_ru3.wav,Competition,Competition,True,,,,Sub-Adult,Juvenile,False,Male,Male,True
+opp_343_ru.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_345_ru.wav,Nursing,Separation,False,,,,,,,,,
+opp_346_ru.wav,Separation,Separation,True,Distress,No distress,False,Adult,Adult,True,Female,Male,False
+opp_347_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_348_ru.wav,Nursing,Separation,False,,,,,,,,,
+opp_349_ru.wav,Competition,Competition,True,,,,,,,,,
+opp_350_ru.wav,Separation,Affiliation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_350_ru1.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_351_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_363_ru.wav,Separation,Affiliation,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_363_ru1.wav,Separation,Separation,True,No distress,No distress,True,Adult,Sub-Adult,False,Female,Female,True
+opp_364_ru.wav,Separation,Separation,True,Distress,No distress,False,,,,,,
+opp_368_ru.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_368_ru1.wav,Affiliation,Separation,False,,,,Juvenile,Sub-Adult,False,,,
+opp_369_ru.wav,Separation,Separation,True,,,,Infant,Juvenile,False,,,
+opp_374_ru.wav,,,,,,,,,,,,
+opp_381_ru.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,Female,Female,True
+opp_381_ru1.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_382_ru.wav,Separation,Affiliation,False,No distress,No distress,True,Juvenile,Sub-Adult,False,Male,Female,False
+opp_386_ru.wav,Separation,Separation,True,,,,Juvenile,Sub-Adult,False,Male,Female,False
+opp_395_ru.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_395_ru1.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_398_ru.wav,Nursing,Competition,False,,,,,,,,,
+opp_401_ru1.wav,Competition,Competition,True,,,,Juvenile,Sub-Adult,False,Female,Male,False
+opp_401_ru2.wav,Competition,Nursing,False,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_402_ru.wav,Separation,Separation,True,,,,Juvenile,Sub-Adult,False,Male,Female,False
+opp_402_ru1.wav,Separation,Separation,True,,,,Juvenile,Sub-Adult,False,Male,Female,False
+opp_403_ru.wav,Nursing,Nursing,True,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_403_ru1.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_403_ru2.wav,Nursing,Competition,False,,,,Juvenile,Sub-Adult,False,Female,Female,True
+opp_403_ru3.wav,Nursing,Separation,False,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_408_ru.wav,Competition,Nursing,False,,,,Sub-Adult,Juvenile,False,Male,Male,True
+opp_412_ru.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_413_ru.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_413_ru1.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_413_ru2.wav,Competition,Competition,True,,,,Juvenile,Sub-Adult,False,Male,Male,True
+opp_414_ru.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_416_ru1.wav,Affiliation,Competition,False,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_416_ru2.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_417_ru.wav,,,,,,,Juvenile,Sub-Adult,False,Female,Male,False
+opp_417_ru1.wav,,,,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_420_ru.wav,,,,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_424_ru.wav,Competition,Affiliation,False,No distress,Distress,False,Adult,Adult,True,Female,Female,True
+opp_428_ru.wav,Affiliation,Competition,False,,,,Sub-Adult,Juvenile,False,Male,Female,False
+opp_431_ru.wav,Separation,Competition,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_432_ru1.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_432_ru2.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Sub-Adult,False,Male,Female,False
+opp_432_ru3.wav,Separation,Separation,True,Distress,Distress,True,,,,Female,Female,True
+opp_432_ru4.wav,Separation,Logistics,False,Distress,No distress,False,,,,Female,Female,True
+opp_432_ru5.wav,Separation,Competition,False,Distress,Distress,True,,,,Female,Female,True
+opp_432_ru6.wav,Separation,Competition,False,Distress,No distress,False,,,,Female,Female,True
+opp_432_ru7.wav,Separation,Separation,True,Distress,No distress,False,,,,Female,Female,True
+opp_432_ru8.wav,Separation,Separation,True,Distress,No distress,False,,,,Female,Male,False
+opp_432_rua.wav,Separation,Separation,True,Distress,No distress,False,Juvenile,Juvenile,True,Male,Male,True
+opp_432_rub.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Sub-Adult,False,Male,Male,True
+opp_439_ru.wav,Separation,Competition,False,No distress,Distress,False,Adult,Adult,True,Female,Female,True
+opp_439_ru1.wav,Separation,Affiliation,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_442_ru.wav,Separation,Separation,True,,,,Juvenile,Sub-Adult,False,Male,Female,False
+opp_445_ru.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Juvenile,False,Male,Male,True
+opp_445_ru1.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_449_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_450_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_452_ru.wav,Separation,Affiliation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_452_ru1.wav,Separation,Competition,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_452_ru2.wav,Separation,Logistics,False,,,,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_456_ru.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_457_ru.wav,Competition,Nursing,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_457_ru1.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_457_ru2.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_466_ru.wav,Competition,Nursing,False,No distress,No distress,True,Juvenile,Juvenile,True,Male,Female,False
+opp_466_ru1.wav,Competition,Competition,True,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_467_ru.wav,Affiliation,Logistics,False,,,,Adult,Adult,True,Female,Female,True
+opp_467_ru1.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_469_ru.wav,Affiliation,Affiliation,True,,,,Adult,Sub-Adult,False,Female,Male,False
+opp_471_ru1.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_471_ru2.wav,Affiliation,Affiliation,True,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_471_ru3.wav,Affiliation,Nursing,False,,,,Adult,Juvenile,False,Female,Female,True
+opp_473_ru.wav,Nursing,Competition,False,,,,Juvenile,Sub-Adult,False,Male,Male,True
+opp_473_ru1.wav,Nursing,Competition,False,,,,Juvenile,Sub-Adult,False,Male,Male,True
+opp_486_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Adult,False,Female,Female,True
+opp_491_ru.wav,Separation,Competition,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_493_ru.wav,Separation,Logistics,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_494_ru.wav,Separation,Separation,True,No distress,Distress,False,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_495_ru.wav,Competition,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_498_ru1.wav,Competition,Separation,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_498_ru2.wav,Affiliation,Affiliation,True,,,,Adult,Juvenile,False,Female,Male,False
+opp_498_ru3.wav,Competition,Competition,True,No distress,Distress,False,Adult,Sub-Adult,False,Female,Male,False
+opp_499_ru.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_499_ru1.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_499_ru3.wav,Competition,Separation,False,,,,Juvenile,Sub-Adult,False,Male,Female,False
+opp_504_ru.wav,Separation,Separation,True,,,,Infant,Juvenile,False,,,
+opp_504_ru1.wav,Separation,Separation,True,,,,Infant,Juvenile,False,,,
+opp_504_ru2.wav,Separation,Separation,True,,,,Infant,Juvenile,False,,,
+opp_504_ru3.wav,Separation,Separation,True,,,,Infant,Sub-Adult,False,,,
+opp_504_ru4.wav,Separation,Separation,True,,,,Infant,Juvenile,False,,,
+opp_504_ru5.wav,Separation,Separation,True,,,,Infant,Sub-Adult,False,,,
+opp_505_ru.wav,Affiliation,Competition,False,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_506_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_508_ru1.wav,Separation,Separation,True,No distress,Distress,False,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_508_ru2.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Juvenile,False,Male,Male,True
+opp_509_ru.wav,Separation,Affiliation,False,,,,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_509_ru1.wav,Separation,Separation,True,,,,Sub-Adult,Juvenile,False,Female,Male,False
+opp_509_ru3.wav,Separation,Separation,True,,,,Sub-Adult,Juvenile,False,Female,Male,False
+opp_509_ru4.wav,Separation,Separation,True,,,,Sub-Adult,Adult,False,Female,Male,False
+opp_509_ru5.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_509_ru6.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_511_ru.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Juvenile,True,,,
+opp_511_ru1.wav,Separation,Competition,False,Distress,Distress,True,Juvenile,Juvenile,True,,,
+opp_511_ru2.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Juvenile,True,,,
+opp_514_ru1.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_515_ru.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_517_ru.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_518_ru.wav,Separation,Separation,True,,,,Adult,Adult,True,Female,Female,True
+opp_519_ru.wav,Affiliation,Nursing,False,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_527_ru.wav,Nursing,Separation,False,,,,Juvenile,Juvenile,True,,,
+opp_528_ru.wav,Separation,Separation,True,,,,Sub-Adult,Adult,False,Female,Female,True
+opp_530_ru1.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_530_ru2.wav,Separation,Affiliation,False,No distress,No distress,True,Juvenile,Sub-Adult,False,Male,Female,False
+opp_531_ru.wav,Competition,Affiliation,False,Distress,No distress,False,Adult,Sub-Adult,False,Female,Female,True
+opp_531_ru1.wav,Competition,Separation,False,Distress,Distress,True,Adult,Sub-Adult,False,Female,Female,True
+opp_542_ru.wav,Affiliation,Logistics,False,,,,Adult,Adult,True,Female,Female,True
+opp_543_ru.wav,,,,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_543_ru1.wav,,,,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_543_ru2.wav,,,,No distress,No distress,True,Sub-Adult,Juvenile,False,Male,Male,True
+opp_545_ru.wav,Logistics,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_545_ru1.wav,Logistics,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_545_ru2.wav,Logistics,Affiliation,False,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_548_ru.wav,Competition,Affiliation,False,No distress,Distress,False,Adult,Adult,True,Female,Female,True
+opp_553_ru.wav,Logistics,Separation,False,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_556_ru.wav,Competition,Affiliation,False,No distress,No distress,True,Adult,Sub-Adult,False,Female,Female,True
+opp_557_ru.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_558_ru1.wav,Affiliation,Affiliation,True,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_558_ru2.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_559_ru.wav,Separation,Competition,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_560_ru.wav,Separation,Separation,True,No distress,Distress,False,Sub-Adult,Juvenile,False,Male,Male,True
+opp_560_ru1.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Adult,False,Male,Female,False
+opp_561_ru.wav,,,,,,,,,,,,
+opp_562_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_564_ru.wav,,,,,,,,,,,,
+opp_566_ru.wav,Logistics,Affiliation,False,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_570_ru.wav,Competition,Competition,True,,,,,,,,,
+opp_570_ru1.wav,Competition,Nursing,False,,,,,,,,,
+opp_570_ru2.wav,Competition,Nursing,False,,,,,,,,,
+opp_571_ru.wav,Competition,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_572_ru.wav,Separation,Competition,False,Distress,No distress,False,Infant,Juvenile,False,Female,Female,True
+opp_573_ru.wav,,,,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_576_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_581_ru.wav,Competition,Separation,False,No distress,No distress,True,,,,Male,Male,True
+opp_581_ru1.wav,Competition,Competition,True,No distress,No distress,True,,,,Male,Male,True
+opp_581_ru2.wav,Competition,Competition,True,No distress,Distress,False,,,,Male,Male,True
+opp_582_ru.wav,Affiliation,Separation,False,,,,Sub-Adult,Juvenile,False,Female,Male,False
+opp_582_ru1.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_582_ru2.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_582_ru3.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_582_ru4.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Adult,False,Female,Female,True
+opp_582_ru5.wav,Affiliation,Competition,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_582_ru6.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_584_ru.wav,Separation,Affiliation,False,No distress,Distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_589_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_591_ru1.wav,,,,No distress,No distress,True,,,,,,
+opp_591_ru2.wav,Competition,Competition,True,No distress,No distress,True,,,,,,
+opp_598_ru.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_598_ru1.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_600_ru.wav,,,,No distress,No distress,True,Adult,Sub-Adult,False,Female,Female,True
+opp_601_ru2.wav,Competition,Nursing,False,No distress,No distress,True,Juvenile,Juvenile,True,Female,Female,True
+opp_602_ru.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_602_ru1.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_604_ru.wav,Separation,Separation,True,No distress,Distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_606_ru.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_608_ru.wav,Separation,Affiliation,False,Distress,No distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_608_ru1.wav,Separation,Separation,True,Distress,Distress,True,Sub-Adult,Juvenile,False,Female,Female,True
+opp_608_ru2.wav,Separation,Separation,True,Distress,Distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_608_ru3.wav,Separation,Separation,True,Distress,Distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_608_ru4.wav,Separation,Separation,True,Distress,No distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_608_ru5.wav,Separation,Affiliation,False,Distress,No distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_616_ru.wav,Separation,Separation,True,Distress,No distress,False,Juvenile,Sub-Adult,False,,,
+opp_616_ru1.wav,Separation,Affiliation,False,Distress,Distress,True,Juvenile,Sub-Adult,False,,,
+opp_616_ru2.wav,Separation,Separation,True,Distress,No distress,False,Juvenile,Sub-Adult,False,,,
+opp_616_ru3.wav,Separation,Nursing,False,Distress,No distress,False,Juvenile,Sub-Adult,False,,,
+opp_618_ru.wav,Separation,Separation,True,,,,Sub-Adult,Adult,False,Female,Female,True
+opp_620_ru1.wav,Logistics,Separation,False,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_620_ru2.wav,Logistics,Competition,False,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_620_ru3.wav,Logistics,Logistics,True,,,,Adult,Adult,True,Female,Female,True
+opp_622_ru.wav,Competition,Competition,True,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_623_ru.wav,,,,,,,Adult,Adult,True,Male,Female,False
+opp_623_ru1.wav,,,,,,,Adult,Adult,True,Male,Female,False
+opp_624_ru.wav,,,,,,,Sub-Adult,Adult,False,Female,Female,True
+opp_625_ru.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_627_ru.wav,,,,,,,Adult,Sub-Adult,False,Male,Female,False
+opp_627_ru1.wav,,,,,,,Adult,Adult,True,Male,Female,False
+opp_629_ru.wav,Separation,Separation,True,Distress,Distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_634_ru.wav,Competition,Competition,True,,,,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_637_ru.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_641_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Adult,False,Female,Female,True
+opp_645_ru.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,,,
+opp_645_ru1.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,,,
+opp_647_ru.wav,Separation,Logistics,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_649_ru.wav,Competition,Separation,False,,,,Juvenile,Sub-Adult,False,Female,Male,False
+opp_650_ru.wav,Competition,Separation,False,No distress,Distress,False,Juvenile,Sub-Adult,False,Female,Female,True
+opp_650_ru1.wav,Competition,Competition,True,No distress,Distress,False,Juvenile,Juvenile,True,Female,Female,True
+opp_652_ru.wav,Competition,Competition,True,No distress,No distress,True,Juvenile,Juvenile,True,Male,Female,False
+opp_653_ru.wav,Competition,Nursing,False,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_654_ru.wav,,,,No distress,Distress,False,Adult,Adult,True,Female,Female,True
+opp_661_ru.wav,Nursing,Nursing,True,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_662_ru.wav,,,,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_664_ru.wav,Competition,Competition,True,No distress,Distress,False,Juvenile,Juvenile,True,Female,Male,False
+opp_665_ru.wav,Separation,Affiliation,False,,,,Sub-Adult,Adult,False,Female,Female,True
+opp_667_ru.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Juvenile,True,,,
+opp_667_ru1.wav,Separation,Nursing,False,Distress,No distress,False,Juvenile,Juvenile,True,,,
+opp_667_ru2.wav,Separation,Separation,True,Distress,Distress,True,Juvenile,Juvenile,True,,,
+opp_668_ru.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Juvenile,False,Male,Male,True
+opp_669_ru.wav,Logistics,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_669_ru1.wav,Logistics,Separation,False,,,,Sub-Adult,Juvenile,False,Female,Female,True
+opp_674_ru.wav,,,,No distress,Distress,False,Juvenile,Sub-Adult,False,Male,Male,True
+opp_688_ru.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_688_ru1.wav,Nursing,Competition,False,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_692_ru.wav,Competition,Nursing,False,,,,Sub-Adult,Juvenile,False,Male,Male,True
+opp_694_ru.wav,Competition,Competition,True,Distress,Distress,True,Sub-Adult,Juvenile,False,Male,Female,False
+opp_697_ru.wav,Competition,Competition,True,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_698_ru.wav,Separation,Separation,True,,,,Adult,Adult,True,Female,Female,True
+opp_699_ru.wav,Separation,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_700_ru.wav,Separation,Logistics,False,,,,Adult,Adult,True,Female,Female,True
+opp_701_ru.wav,Separation,Logistics,False,,,,Adult,Adult,True,Female,Female,True
+opp_702_ru.wav,Separation,Separation,True,,,,,,,Female,Female,True
+opp_705_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_707_ru.wav,Competition,Competition,True,Distress,No distress,False,Sub-Adult,Juvenile,False,Male,Male,True
+opp_708_ru.wav,Affiliation,Affiliation,True,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_710_ru1.wav,Separation,Separation,True,No distress,No distress,True,Adult,Sub-Adult,False,Female,Female,True
+opp_710_ru2.wav,Separation,Affiliation,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_712_ru.wav,Affiliation,Competition,False,,,,Adult,Adult,True,Female,Female,True
+opp_716_ru.wav,Competition,Affiliation,False,No distress,No distress,True,Adult,Sub-Adult,False,Male,Male,True
+opp_717_ru.wav,Separation,Separation,True,,,,Sub-Adult,Juvenile,False,Female,Female,True
+opp_717_ru1.wav,Separation,Logistics,False,,,,Sub-Adult,Juvenile,False,Female,Female,True
+opp_717_ru2.wav,Separation,Nursing,False,,,,Sub-Adult,Juvenile,False,Female,Female,True
+opp_727_ru.wav,Affiliation,Nursing,False,,,,Infant,Juvenile,False,Female,Male,False
+opp_728_ru.wav,Competition,Competition,True,Distress,Distress,True,Adult,Sub-Adult,False,Male,Female,False
+opp_736_ru.wav,Competition,Competition,True,Distress,Distress,True,,,,,,
+opp_739_ru.wav,Competition,Logistics,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_743_ru.wav,Competition,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_743_ru1.wav,Competition,Separation,False,,,,Sub-Adult,Juvenile,False,Female,Female,True
+opp_744_ru.wav,Competition,Competition,True,No distress,Distress,False,Adult,Sub-Adult,False,Male,Male,True
+opp_746_ru1.wav,Separation,Competition,False,No distress,Distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_746_ru2.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_748_ru.wav,Nursing,Competition,False,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_748_ru1.wav,Nursing,Competition,False,,,,Sub-Adult,Juvenile,False,Male,Male,True
+opp_749_ru.wav,Nursing,Separation,False,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_750_ru.wav,Separation,Separation,True,,,,Juvenile,Juvenile,True,Male,Female,False
+opp_750_ru1.wav,Separation,Separation,True,,,,Juvenile,Juvenile,True,Male,Female,False
+opp_754_ru.wav,,,,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_754_ru2.wav,,,,,,,,,,,,
+opp_755_ru.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Female,False
+opp_755_ru1.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Female,False
+opp_755_ru2.wav,Competition,Logistics,False,,,,Juvenile,Sub-Adult,False,Male,Male,True
+opp_758_ru1.wav,Separation,Affiliation,False,No distress,No distress,True,Adult,Adult,True,Female,Male,False
+opp_758_ru2.wav,Separation,Affiliation,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_758_ru4.wav,Separation,Logistics,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_759_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Juvenile,False,Female,Male,False
+opp_759_ru1.wav,Separation,Separation,True,No distress,Distress,False,Sub-Adult,Juvenile,False,Female,Female,True
+opp_761_ru.wav,,,,,,,,,,,,
+opp_762_ru.wav,Affiliation,Affiliation,True,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_763_ru.wav,Affiliation,Separation,False,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_763_ru1.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_763_ru2.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_766_ru.wav,Competition,Affiliation,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_767_ru.wav,,,,,,,,,,,,
+opp_768_ru.wav,Separation,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_770_ru.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_771_ru.wav,Separation,Separation,True,No distress,No distress,True,Sub-Adult,Juvenile,False,Female,Male,False
+opp_774_ru.wav,Logistics,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_775_ru.wav,Separation,Logistics,False,,,,Adult,Adult,True,Female,Female,True
+opp_778_ru.wav,Separation,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_779_ru.wav,Separation,Separation,True,,,,Adult,Adult,True,Female,Female,True
+opp_782_ru.wav,Competition,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_786_ru.wav,Competition,Separation,False,,,,Juvenile,Sub-Adult,False,Male,Female,False
+opp_789_ru.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_789_ru1.wav,Separation,Separation,True,,,,Sub-Adult,Juvenile,False,Male,Male,True
+opp_789_ru2.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_793_ru.wav,Competition,Competition,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_800_ru.wav,Competition,Separation,False,Distress,No distress,False,Sub-Adult,Sub-Adult,True,Male,Female,False
+opp_801_ru.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_804_ru.wav,Logistics,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_806_ru.wav,Separation,Logistics,False,,,,Adult,Adult,True,Female,Female,True
+opp_807_ru.wav,Competition,Competition,True,No distress,Distress,False,Juvenile,Juvenile,True,Male,Male,True
+opp_807_ru1.wav,Competition,Competition,True,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_807_ru2.wav,Competition,Nursing,False,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_809_ru.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_809_ru1.wav,Separation,Separation,True,,,,Adult,Adult,True,Female,Female,True
+opp_810_ru.wav,Logistics,Separation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_814_ru.wav,Separation,Logistics,False,No distress,No distress,True,Juvenile,Sub-Adult,False,Male,Female,False
+opp_816_ru.wav,Competition,Nursing,False,No distress,Distress,False,Juvenile,Sub-Adult,False,Male,Female,False
+opp_817_ru.wav,,,,,,,Sub-Adult,Adult,False,Male,Female,False
+opp_818_ru.wav,Competition,Separation,False,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_819_ru.wav,Competition,Affiliation,False,No distress,No distress,True,Sub-Adult,Sub-Adult,True,Male,Male,True
+opp_822_ru.wav,Affiliation,Separation,False,,,,Juvenile,Sub-Adult,False,Female,Female,True
+opp_823_ru.wav,Competition,Competition,True,No distress,No distress,True,,,,,,
+opp_824_ru1.wav,Separation,Separation,True,,,,Juvenile,Sub-Adult,False,Female,Male,False
+opp_824_ru2.wav,Separation,Separation,True,,,,Adult,Adult,True,Female,Female,True
+opp_824_ru4.wav,Separation,Affiliation,False,,,,Juvenile,Sub-Adult,False,Female,Male,False
+opp_824_ru5.wav,,,,,,,Adult,Adult,True,Female,Female,True
+opp_830_ru1.wav,Separation,Competition,False,No distress,Distress,False,Juvenile,Juvenile,True,Female,Male,False
+opp_830_ru2.wav,Separation,Nursing,False,No distress,Distress,False,Juvenile,Juvenile,True,Female,Male,False
+opp_830_ru3.wav,Separation,Separation,True,No distress,Distress,False,Juvenile,Infant,False,Female,Female,True
+opp_830_ru4.wav,Separation,Separation,True,No distress,Distress,False,Juvenile,Infant,False,Female,Male,False
+opp_831_ru1.wav,Separation,Separation,True,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_831_ru2.wav,Separation,Separation,True,,,,Juvenile,Juvenile,True,Female,Male,False
+opp_832_ru1.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_833_ru1.wav,Separation,Separation,True,No distress,Distress,False,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_833_ru2.wav,Separation,Affiliation,False,No distress,No distress,True,Adult,Adult,True,Female,Female,True
+opp_835_ru.wav,Logistics,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_836_ru.wav,Nursing,Nursing,True,,,,Juvenile,Juvenile,True,Male,Male,True
+opp_837_ru.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Adult,False,Male,Female,False
+opp_838_ru.wav,Competition,Competition,True,No distress,No distress,True,Sub-Adult,Juvenile,False,Female,Female,True
+opp_843_ru.wav,Separation,Affiliation,False,No distress,No distress,True,Sub-Adult,Adult,False,Male,Female,False
+opp_845_ru.wav,Affiliation,Competition,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_845_ru1.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_848_ru.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_848_ru1.wav,Affiliation,Affiliation,True,,,,Sub-Adult,Adult,False,Female,Female,True
+opp_852_ru1.wav,Separation,Nursing,False,Distress,Distress,True,Infant,Juvenile,False,Male,Female,False
+opp_852_ru1b.wav,Separation,Nursing,False,Distress,No distress,False,Infant,Juvenile,False,Male,Male,True
+opp_852_ru2.wav,Separation,Competition,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_852_ru2a.wav,Separation,Affiliation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_852_ru2b.wav,Separation,Affiliation,False,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_853_ru.wav,Competition,Competition,True,,,,Sub-Adult,Sub-Adult,True,Female,Female,True
+opp_859_ru.wav,Nursing,Competition,False,,,,Infant,Juvenile,False,Male,Male,True
+opp_864_ru1.wav,Separation,Separation,True,,,,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_865_ru1.wav,Affiliation,Affiliation,True,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_865_ru2.wav,Affiliation,Affiliation,True,,,,,,,,,
+opp_865_ru3.wav,Affiliation,Separation,False,,,,,,,,,
+opp_866_ru.wav,Competition,Competition,True,No distress,No distress,True,Juvenile,Juvenile,True,Male,Male,True
+opp_868_ru.wav,Separation,Affiliation,False,,,,Adult,Adult,True,Female,Female,True
+opp_870_ru1.wav,Separation,Separation,True,No distress,No distress,True,Juvenile,Juvenile,True,Female,Female,True
+opp_870_ru2.wav,Separation,Separation,True,No distress,Distress,False,Juvenile,Juvenile,True,Female,Male,False
+opp_872_ru1.wav,Affiliation,Separation,False,,,,Adult,Sub-Adult,False,Female,Female,True
+opp_872_ru2.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_872_ru3.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_872_ru4.wav,Affiliation,Separation,False,,,,Adult,Adult,True,Female,Female,True
+opp_876_ru.wav,Separation,Competition,False,Distress,No distress,False,Juvenile,Juvenile,True,Male,Male,True
+opp_876_ru1.wav,Separation,Competition,False,Distress,No distress,False,Juvenile,Juvenile,True,Male,Male,True
+opp_876_ru2.wav,Separation,Separation,True,Distress,No distress,False,Juvenile,Sub-Adult,False,Male,Male,True
+opp_876_ru3.wav,Separation,Competition,False,Distress,No distress,False,Juvenile,Juvenile,True,Male,Male,True
+opp_878_ru.wav,Affiliation,Affiliation,True,,,,Adult,Adult,True,Female,Female,True
+opp_881_ru.wav,Affiliation,Logistics,False,,,,Sub-Adult,Sub-Adult,True,Female,Male,False
+opp_881_ru1.wav,Affiliation,Competition,False,,,,Sub-Adult,Juvenile,False,Female,Female,True
