@@ -1404,7 +1404,7 @@ with tab5:
         "This app  automatically identify call type."
     )
 
-    st.subheader("1. Upload a Rumble Recording")
+    st.subheader("1. Upload an elephant Recording")
 
     uploaded = st.file_uploader(
         "Choose an audio file",
@@ -1450,7 +1450,7 @@ with tab5:
 
         with c1:
             start_time = st.number_input(
-                "Rumble start time (seconds)",
+                " start time (seconds)",
                 min_value=0.0,
                 max_value=max(audio_duration, 0.0),
                 value=0.0,
@@ -1459,7 +1459,7 @@ with tab5:
 
         with c2:
             end_time = st.number_input(
-                "Rumble end time (seconds)",
+                " end time (seconds)",
                 min_value=0.1,
                 max_value=max(audio_duration, 0.1),
                 value=max(audio_duration, 0.1),
