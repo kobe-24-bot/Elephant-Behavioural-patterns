@@ -136,6 +136,87 @@ def extract_embedding(
     return mean_embedding.astype(np.float32), duration
 
 
+def predict_call_type(
+    audio_path: str | Path,
+    model_path: str | Path = "outputs/call_type_model.joblib",
+    start_time: float = 0.0,
+    end_time: float | None = None,
+    low_hz: float = 20.0,
+    high_hz: float = 1000.0,
+) -> tuple[str, float, dict]:
+    """
+    Predict whether an uploaded elephant audio recording is
+    Rumble, Roar or Trumpet.
+
+    The saved bundle must contain:
+    - extractor_name
+    - scaler
+    - reducer
+    - model
+    """
+
+    model_path = Path(model_path)
+
+    if not model_path.exists():
+        raise FileNotFoundError(
+            f"Call-type model not found: {model_path}. "
+            "Train and save the model using 2_call_types_notebook.ipynb."
+        )
+
+    # Load the saved call-type model bundle
+    bundle = joblib.load(model_path)
+
+    required_keys = ["extractor_name", "scaler", "reducer", "model"]
+
+    missing_keys = [
+        key for key in required_keys if key not in bundle
+    ]
+
+    if missing_keys:
+        raise ValueError(
+            f"Call-type model bundle is missing: {missing_keys}"
+        )
+
+    extractor_name = bundle["extractor_name"]
+    scaler = bundle["scaler"]
+    reducer = bundle["reducer"]
+    classifier = bundle["model"]
+
+    # Extract audio embedding using the selected pretrained extractor
+    embedding, duration = extract_embedding(
+        audio_path=audio_path,
+        extractor_name=extractor_name,
+        start_time=start_time,
+        end_time=end_time,
+        low_hz=low_hz,
+        high_hz=high_hz,
+    )
+
+    # Convert embedding into the shape expected by sklearn
+    features = embedding.reshape(1, -1)
+
+    # Apply the same fitted preprocessing used during training
+    scaled_features = scaler.transform(features)
+    reduced_features = reducer.transform(scaled_features)
+
+    # Predict call type
+    prediction = str(classifier.predict(reduced_features)[0])
+
+    # Calculate confidence if the classifier supports probabilities
+    confidence = None
+
+    if hasattr(classifier, "predict_proba"):
+        probabilities = classifier.predict_proba(reduced_features)[0]
+        confidence = float(np.max(probabilities))
+
+    details = {
+        "extractor": extractor_name,
+        "duration_seconds": float(duration),
+        "confidence": confidence,
+    }
+
+    return prediction, confidence, details
+
 def predict_rumble(
     audio_path: str | Path,
     results_dir: str | Path = "outputs/behaviour_classification",

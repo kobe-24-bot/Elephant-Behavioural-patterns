@@ -1394,23 +1394,22 @@ with tab5:
     st.header("New Audio Prediction")
 
     st.write(
-        "Upload a new, isolated elephant recording to predict "
+        "Upload a new elephant rumble recording to predict "
         "behaviour, distress, age and sex using your saved models."
     )
 
     st.info(
-        "These four models were trained on recordings only. "
-        "Upload a rumble, roar or trumpet. "
-        "This app  automatically identify call type."
+        "This prediction system is trained on elephant rumble recordings only. "
+        "Please upload an isolated rumble recording. Roar and trumpet "
+        "classification is not currently supported."
     )
 
-    st.subheader("1. Upload an elephant Recording")
+    st.subheader("1. Upload an elephant recording")
 
     uploaded = st.file_uploader(
         "Choose an audio file",
         type=["wav", "mp3", "flac", "ogg"]
     )
-  
 
     if uploaded is not None:
 
@@ -1435,98 +1434,80 @@ with tab5:
             )
 
         except Exception as exc:
-
             audio_duration = 0.0
             st.error(f"Could not read this audio file: {exc}")
 
-      
-        st.caption(
-            "The original training data used expert-annotated "
-            "frequency limits. The defaults (20–1000 Hz) are "
-            "starting values, not automatically detected limits."
-        )
-
-if st.button(
-    "Generate Predictions",
-    type="primary",
-    disabled=(audio_duration <= 0)
-):
-
-    try:
-
-        with st.spinner(
-            "Extracting audio embeddings and running saved models. "
-            "The first run may take longer."
+        if st.button(
+            "Generate Predictions",
+            type="primary",
+            disabled=(audio_duration <= 0)
         ):
-
-            predictions, details = predict_rumble(
-                audio_path=audio_path,
-                results_dir=str(RESULTS_DIR)
-            )
-
-        # Keep all your existing prediction display code here.
-
-
-                    st.success("Predictions generated successfully!")
-
-                    st.subheader("3. Prediction Results")
-
-                    labels = list(predictions.keys())
-
-                    cols = st.columns(len(labels))
-
-                    for col, label in zip(cols, labels):
-
-                        with col:
-                            st.metric(
-                                label=label,
-                                value=predictions[label]
-                            )
-
-                    with st.expander("View Model Details"):
-
-                        st.write(
-                            "Analysed rumble duration: "
-                            f"{details['duration_seconds']:.2f} seconds"
-                        )
-
-                        for task, info in details["tasks"].items():
-
-                            st.write(
-                                f"**{task}:** "
-                                f"Feature set = {info['feature_set']} | "
-                                f"Classifier = {info['classifier']}"
-                            )
-
-                    st.warning(
-                        "These are model predictions, not verified "
-                        "ground-truth labels. Their reliability depends "
-                        "on the new recording being comparable to the "
-                        "training recordings and on the selected "
-                        "frequency range."
+            try:
+                with st.spinner(
+                    "Extracting audio embeddings and running saved models. "
+                    "The first run may take longer."
+                ):
+                    predictions, details = predict_rumble(
+                        audio_path=audio_path,
+                        results_dir=str(RESULTS_DIR)
                     )
 
-                except Exception as exc:
+                st.success("Predictions generated successfully!")
 
-                    st.error("Prediction could not be completed.")
-                    st.exception(exc)
+                st.subheader("2. Prediction Results")
+
+                labels = list(predictions.keys())
+                cols = st.columns(len(labels))
+
+                for col, label in zip(cols, labels):
+                    with col:
+                        st.metric(
+                            label=label,
+                            value=predictions[label]
+                        )
+
+                with st.expander("View Model Details"):
+                    st.write(
+                        "Analysed rumble duration: "
+                        f"{details['duration_seconds']:.2f} seconds"
+                    )
+
+                    for task, info in details["tasks"].items():
+                        st.write(
+                            f"**{task}:** "
+                            f"Feature set = {info['feature_set']} | "
+                            f"Classifier = {info['classifier']}"
+                        )
+
+                st.warning(
+                    "These are model predictions, not verified "
+                    "ground-truth labels. Their reliability depends "
+                    "on the new recording being comparable to the "
+                    "training recordings."
+                )
+
+            except Exception as exc:
+                st.error("Prediction could not be completed.")
+                st.exception(exc)
 
     else:
-
         st.markdown(
             """
             **What happens after upload?**
 
-            1. Audio is converted to mono at 4 kHz.
-            2. The selected segment is filtered and normalised.
-            3. VGGish, YAMNet, BirdNET and Perch generate embeddings.
-            4. Each saved task model uses its selected feature set.
-            5. Predictions for Behaviour, Distress, Age and Sex are displayed.
+            1. The complete uploaded recording is prepared for analysis.
+            2. Audio is converted to mono and resampled to 4 kHz.
+            3. The audio is filtered and normalised using the defaults in
+               `predict_audio.py`.
+            4. VGGish, YAMNet, BirdNET and Perch generate embeddings.
+            5. Each saved task model uses its selected feature set.
+            6. Predictions for Behaviour, Distress, Age and Sex are displayed.
             """
         )
 
 
 # ============================================================
+
 # FOOTER
 # ============================================================
 
