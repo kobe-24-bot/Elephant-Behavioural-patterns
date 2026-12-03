@@ -1410,6 +1410,7 @@ with tab5:
         "Choose an audio file",
         type=["wav", "mp3", "flac", "ogg"]
     )
+  
 
     if uploaded is not None:
 
@@ -1438,96 +1439,33 @@ with tab5:
             audio_duration = 0.0
             st.error(f"Could not read this audio file: {exc}")
 
-        st.subheader("2. Set Rumble Segment and Frequency Range")
-
-        st.caption(
-            "For a file containing one rumble, use the full clip. "
-            "If the file contains silence or other sounds, select "
-            "the rumble's start and end times."
-        )
-
-        c1, c2 = st.columns(2)
-
-        with c1:
-            start_time = st.number_input(
-                " start time (seconds)",
-                min_value=0.0,
-                max_value=max(audio_duration, 0.0),
-                value=0.0,
-                step=0.1
-            )
-
-        with c2:
-            end_time = st.number_input(
-                " end time (seconds)",
-                min_value=0.1,
-                max_value=max(audio_duration, 0.1),
-                value=max(audio_duration, 0.1),
-                step=0.1
-            )
-
-        c3, c4 = st.columns(2)
-
-        with c3:
-            low_hz = st.number_input(
-                "Low frequency limit (Hz)",
-                min_value=1.0,
-                max_value=1999.0,
-                value=20.0,
-                step=10.0
-            )
-
-        with c4:
-            high_hz = st.number_input(
-                "High frequency limit (Hz)",
-                min_value=2.0,
-                max_value=2000.0,
-                value=1000.0,
-                step=10.0
-            )
-
+      
         st.caption(
             "The original training data used expert-annotated "
             "frequency limits. The defaults (20–1000 Hz) are "
             "starting values, not automatically detected limits."
         )
 
-        if st.button(
-            "Generate Predictions",
-            type="primary",
-            disabled=(audio_duration <= 0)
+if st.button(
+    "Generate Predictions",
+    type="primary",
+    disabled=(audio_duration <= 0)
+):
+
+    try:
+
+        with st.spinner(
+            "Extracting audio embeddings and running saved models. "
+            "The first run may take longer."
         ):
 
-            if end_time <= start_time:
-                st.error("End time must be greater than start time.")
+            predictions, details = predict_rumble(
+                audio_path=audio_path,
+                results_dir=str(RESULTS_DIR)
+            )
 
-            elif high_hz <= low_hz:
-                st.error(
-                    "High frequency must be greater than low frequency."
-                )
+        # Keep all your existing prediction display code here.
 
-            elif end_time > audio_duration + 0.01:
-                st.error(
-                    "End time cannot exceed the audio duration."
-                )
-
-            else:
-
-                try:
-
-                    with st.spinner(
-                        "Extracting audio embeddings and running saved models. "
-                        "The first run may take longer."
-                    ):
-
-                        predictions, details = predict_rumble(
-                            audio_path=audio_path,
-                            results_dir=str(RESULTS_DIR),
-                            start_time=float(start_time),
-                            end_time=float(end_time),
-                            low_hz=float(low_hz),
-                            high_hz=float(high_hz)
-                        )
 
                     st.success("Predictions generated successfully!")
 
