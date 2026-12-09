@@ -1259,11 +1259,7 @@ with tab3:
 
         st.subheader(f"{task_choice} - Performance Comparison")
 
-        st.dataframe(
-            comparison,
-            use_container_width=True,
-            hide_index=True
-        )
+      
 
         st.subheader("Macro-F1 Comparison")
 
