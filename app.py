@@ -1161,12 +1161,7 @@ with tab4:
                             f"Classifier = {info['classifier']}"
                         )
 
-                st.warning(
-                    "These are model predictions, not verified "
-                    "ground-truth labels. Their reliability depends "
-                    "on the new recording being comparable to the "
-                    "training recordings."
-                )
+              
 
             except Exception as exc:
                 st.error("Prediction could not be completed.")
