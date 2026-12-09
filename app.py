@@ -114,12 +114,12 @@ with tab1:
 
     st.markdown(
         """
-        - Analyse acoustic features extracted from elephant rumble recordings.
+        - Analyse acoustic features extracted from elephant recordings.
         - Compare different pretrained audio feature extractors.
         - Evaluate machine-learning classifiers for multiple prediction tasks.
         - Identify the best feature extractor and classifier combination
           for each task.
-        - Use the saved models to predict characteristics of new rumble audio.
+        - Use the saved models to predict characteristics of new elephant audio.
         """
     )
 
@@ -127,7 +127,7 @@ with tab1:
 
     st.code(
         """
-        Elephant Rumble Audio
+        Elephant Audio
                  |
                  v
         Audio Preprocessing
@@ -192,120 +192,17 @@ with tab1:
         """
         - **Logistic Regression:** Linear classification model.
         - **RBF SVM:** Support Vector Machine with a radial basis function kernel.
-        - **Random Forest:** Ensemble of decision trees.
-        - **Chance Baseline:** Stratified dummy classifier used for comparison.
-        """
+        - **Random Forest:** Ensemble of decision trees."""
     )
 
-    st.info(
-        "The current application predicts from rumble recordings only. "
-        "Automatic detection of elephant call types is not implemented."
-    )
-    # ============================================================
-    # PROJECT SUMMARY & DETAILED EXPLANATIONS
-    # ============================================================
 
-    st.divider()
-    st.header("Project Summary & Detailed Explanations")
+   
 
-    st.markdown("""
-    This project investigates the use of machine learning and pretrained
-    audio representations to analyse elephant rumble vocalisations and
-    predict behavioural and demographic labels from acoustic data.
+   
 
-    The system compares multiple audio feature extraction models and
-    machine learning classifiers to identify combinations that perform
-    best on the labelled dataset.
-    """)
+   
 
-    # ------------------------------------------------------------
-    # SCIENTIFIC BASIS
-    # ------------------------------------------------------------
-
-    st.subheader("1. Scientific Basis of Elephant Vocal Communication")
-
-    st.markdown("""
-    Elephants are highly social animals that use vocal communication
-    to maintain social relationships, coordinate group activities,
-    respond to environmental conditions and communicate over distances.
-
-    Rumbles are among the most common elephant vocalisations. Their
-    acoustic properties, including spectral characteristics, temporal
-    structure and frequency variation, can carry information related
-    to social context, individual identity and emotional state.
-
-    Research has documented associations between elephant vocalisations
-    and behavioural contexts such as contact, social interactions,
-    group coordination, disturbance, distress and other activities.
-
-    These findings provide the scientific motivation for analysing
-    elephant audio using machine learning. However, a vocalisation
-    should not be interpreted as having one universal behavioural
-    meaning. The association between sound and behaviour can depend
-    on social context, caller characteristics, environment and
-    recording conditions.
-
-    In this project, the machine learning system learns patterns
-    associated with the labels present in the annotated dataset.
-    It does not independently establish the biological meaning
-    of a sound.
-    """)
-
-    st.markdown("### Scientific References")
-
-    st.markdown("""
-    **1. Soltis, J. (2010). Vocal communication in African Elephants
-    (Loxodonta africana). Zoo Biology, 29(2), 192–209.**
-
-    A review of elephant vocal communication, vocal repertoires,
-    rumble characteristics and their role in communication.
-
-    [Read the paper](https://doi.org/10.1002/zoo.20251)
-
-    **2. Soltis et al. (2005). African elephant vocal communication II:
-    rumble variation reflects the individual identity and emotional
-    state of callers. Animal Behaviour, 70, 589–599.**
-
-    Examines variation in rumble acoustic structure and its relationship
-    to caller identity and emotional arousal.
-
-    [Read the paper](https://doi.org/10.1016/j.anbehav.2004.11.016)
-
-    **3. Stoeger et al. (2008). Rumble vocalizations mediate
-    interpartner distance in African elephants, Loxodonta africana.
-    Animal Behaviour, 76, 1601–1608.**
-
-    Investigates the relationship between rumble vocalisations,
-    social partners and their movements.
-
-    [Read the paper](https://doi.org/10.1016/j.anbehav.2008.06.022)
-
-    **4. Does Social Complexity Drive Vocal Complexity?
-    Insights from the Two African Elephant Species (2021).**
-
-    Examines vocal repertoire and behavioural context across
-    African elephant species, providing contextual observations
-    relevant to elephant vocal communication.
-
-    [Read the paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8614502/)
-
-    **5. Vocalizations of wild Asian elephants: Structural
-    classification and social context (2009).**
-
-    Examines acoustic structure and social context in wild Asian
-    elephant vocalisations, including rumbles, trumpets, roars
-    and chirps.
-
-    [Read the paper](https://doi.org/10.1121/1.3224717)
-
-    **6. Classification of African Elephant Loxodonta africana
-    Rumbles Using Acoustic Parameters and Cluster Analysis (2005).**
-
-    Investigates acoustic differences in rumble vocalisations
-    and their association with observed group behaviours.
-
-    [Read the paper](https://doi.org/10.1080/09524622.2005.9753544)
-    """)
+    
 
     # ------------------------------------------------------------
     # FEATURE EXTRACTION
@@ -754,33 +651,7 @@ with tab1:
     acoustic relationships.
     """)
 
-    st.markdown("#### How the Training Process Works")
-
-    st.code("""
-    Labelled Rumble Recordings
-               |
-               v
-    Extracted Feature Tables
-               |
-               v
-    Merge Audio Features with Labels
-               |
-               v
-    Grouped Train-Test Splitting
-               |
-               v
-    Train Classifiers
-               |
-               v
-    Evaluate Macro-F1 and Balanced Accuracy
-               |
-               v
-    Select Best Combination
-               |
-               v
-    Save Final Model
-    """, language="text")
-
+    
     st.markdown("""
     The classification script evaluates five feature-set choices
     and three non-baseline classifiers across four prediction tasks.
@@ -890,11 +761,6 @@ with tab1:
 
     Explores audio preprocessing and extraction of pretrained
     acoustic embeddings from the audio recordings.
-
-    **2_call_types_notebook.ipynb**
-
-    Notebook containing analysis related to vocalisation
-    and call-type information in the dataset.
 
     **3_behaviour_demography_notebook.ipynb**
 
@@ -1042,45 +908,15 @@ with tab1:
     tracked by Git.
     """)
 
-    # ------------------------------------------------------------
-    # SCIENTIFIC LIMITATIONS
-    # ------------------------------------------------------------
-
-    st.subheader("7. Scientific Limitations and Interpretation")
-
-    st.markdown("""
-    Scientific literature supports the study of elephant
-    vocalisations and their relationship with behavioural
-    context. However, these studies do not independently
-    validate every prediction generated by this project.
-
-    The model learns patterns associated with the labels
-    in the available dataset. Its evaluation results reflect
-    performance on the data and validation methodology used
-    in this project.
-
-    The predicted category should therefore be interpreted
-    as a machine learning prediction rather than a definitive
-    biological conclusion.
-
-    Reliable real-world application would require additional
-    validation using independent recordings, careful
-    annotation, contextual observations and appropriate
-    field evaluation.
-
-    The current inference pipeline is designed for rumble
-    recordings. It does not independently verify call type,
-    and user-selected frequency limits may influence
-    the extracted representation.
-    """)
+   
 
 # ============================================================
-# TAB 2: MODEL EVALUATION
+# TAB 2: MODEL EVALUATION AND COMPARISONS
 # ============================================================
 
 with tab2:
 
-    st.header("Model Evaluation")
+    st.header("Model Evaluation And Comparisons")
 
     st.markdown(
         """
@@ -1146,11 +982,16 @@ with tab2:
             cv_results["task"] == selected_task
         ].sort_values("macro_f1", ascending=False)
 
-        st.dataframe(
-            task_results,
-            use_container_width=True,
-            hide_index=True
-        )
+      display_results = task_results.drop(
+    columns=["n", "macro_f1_sd"],
+    errors="ignore"
+)
+
+st.dataframe(
+    display_results,
+    use_container_width=True,
+    hide_index=True
+)
 
         st.subheader("Best Model Performance")
 
@@ -1188,111 +1029,7 @@ with tab2:
             "cv_results.csv was not found. Run "
             "4_behaviour_classification.py first."
         )
-
-    prediction_table = load_prediction_table()
-
-    if prediction_table is not None:
-
-        st.subheader("Out-of-Fold Prediction Results")
-
-        st.write(
-            "These are the saved predictions from the cross-validation "
-            "evaluation, alongside their actual labels."
-        )
-
-        st.dataframe(
-            prediction_table,
-            use_container_width=True,
-            hide_index=True
-        )
-
-        csv_data = prediction_table.to_csv(index=False).encode("utf-8")
-
-        st.download_button(
-            "Download Prediction Table",
-            data=csv_data,
-            file_name="prediction_table.csv",
-            mime="text/csv"
-        )
-
-    else:
-        st.warning("prediction_table.csv was not found.")
-
-
-# ============================================================
-# TAB 3: MODEL COMPARISONS
-# ============================================================
-
-with tab3:
-
-    st.header("Model Comparisons")
-
-    st.markdown(
-        """
-        The classification script compares four individual feature
-        extractors and one concatenated feature set.
-
-        Each feature set is evaluated using Logistic Regression,
-        RBF SVM and Random Forest. A stratified chance baseline
-        is also evaluated separately.
-        """
-    )
-
-    cv_results = load_cv_results()
-
-    if cv_results is not None:
-
-        task_choice = st.selectbox(
-            "Choose prediction task",
-            ["Behaviour", "Distress", "Age", "Sex"],
-            key="comparison_task"
-        )
-
-        comparison = cv_results[
-            cv_results["task"] == task_choice
-        ].copy()
-
-        comparison = comparison.sort_values(
-            "macro_f1",
-            ascending=False
-        )
-
-        st.subheader(f"{task_choice} - Performance Comparison")
-
-      
-
-        st.subheader("Macro-F1 Comparison")
-
-        chart_data = comparison[
-            comparison["classifier"].str.startswith("Chance") == False
-        ].copy()
-
-        chart_data["Combination"] = (
-            chart_data["features"] + " + " + chart_data["classifier"]
-        )
-
-        chart_data = chart_data.set_index("Combination")
-
-        st.bar_chart(
-            chart_data["macro_f1"],
-            y_label="Macro-F1 Score"
-        )
-
-        st.subheader("Best Combination")
-
-        if not chart_data.empty:
-
-            best_combination = chart_data["macro_f1"].idxmax()
-
-            st.success(f"Best combination: {best_combination}")
-
-            best_score = chart_data.loc[
-                best_combination, "macro_f1"
-            ]
-
-            st.metric("Best Macro-F1 Score", f"{best_score:.3f}")
-
-        st.subheader("Compare All Four Tasks")
+   st.subheader("Compare All Four Tasks")
 
         summary_rows = []
 
@@ -1332,11 +1069,12 @@ with tab3:
         )
 
 
+
 # ============================================================
-# TAB 4: VISUALIZATIONS
+# TAB 3: VISUALIZATIONS
 # ============================================================
 
-with tab4:
+with tab3:
 
     st.header("Confusion Matrices")
 
@@ -1390,16 +1128,11 @@ with tab5:
     st.header("New Audio Prediction")
 
     st.write(
-        "Upload a new elephant rumble recording to predict "
+        "Upload a new elephant recording to predict "
         "behaviour, distress, age and sex using your saved models."
     )
 
-    st.info(
-        "This prediction system is trained on elephant rumble recordings only. "
-        "Please upload an isolated rumble recording. Roar and trumpet "
-        "classification is not currently supported."
-    )
-
+   
     st.subheader("1. Upload an elephant recording")
 
     uploaded = st.file_uploader(
