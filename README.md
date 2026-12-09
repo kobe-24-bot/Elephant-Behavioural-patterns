@@ -41,20 +41,6 @@ We train and evaluate on **359 field-labelled recordings** from the Dzanga-Bai c
 
 ---
 
-## System overview
-
-```mermaid
-flowchart LR
-    A[Acoustic transducer<br/>infrasound-capable mic + ADC] --> B[Pre-processing<br/>resample · band-pass · normalise]
-    B --> C{Stage 1<br/>Elephant present?}
-    C -- no --> X[Discard]
-    C -- yes --> D[Stage 2<br/>Call type<br/>rumble / roar / trumpet]
-    D -- rumble --> E[Feature extraction<br/>VGGish · YAMNet · BirdNET · Perch]
-    E --> F[Stage 3<br/>Behaviour · Distress · Age · Sex]
-```
-
-This repository's main contribution is **Stage 3**: behaviour and demography classification. Stages 1 and 2 are planned (see [Future work](#future-work)).
-
 ### Transducer design requirements
 
 These requirements come from the acoustics of elephant calls and from the format of the training data:
