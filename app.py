@@ -81,10 +81,9 @@ st.divider()
 # NAVIGATION
 # ============================================================
 
-tab1, tab2, tab3, tab4, tab5 = st.tabs([
+tab1, tab2, tab3, tab4 = st.tabs([
     "🏠 Project Overview",
-    "📊 Model Evaluation",
-    "⚖️ Model Comparisons",
+    "📊 Model Evaluation & Comparisons",
     "📈 Visualizations",
     "🎧 Audio Prediction"
 ])
@@ -929,10 +928,11 @@ with tab2:
             key="evaluation_task"
         )
 
-               task_results = cv_results[
+        task_results = cv_results[
             cv_results["task"] == selected_task
         ].sort_values("macro_f1", ascending=False)
 
+        # Hide these columns only in the displayed table.
         display_results = task_results.drop(
             columns=["n", "macro_f1_sd"],
             errors="ignore"
@@ -946,8 +946,9 @@ with tab2:
 
         st.subheader("Best Model Performance")
 
+        # Exclude the chance baseline when selecting the best real model.
         actual_models = task_results[
-            task_results["classifier"].str.startswith("Chance")
+            ~task_results["classifier"].astype(str).str.startswith("Chance")
         ]
 
         if not actual_models.empty:
@@ -974,13 +975,12 @@ with tab2:
             st.write(
                 f"**Feature set:** {best_row['features']}"
             )
+        else:
+            st.warning(
+                "No non-baseline model results were found for this task."
+            )
 
-    else:
-        st.warning(
-            "cv_results.csv was not found. Run "
-            "4_behaviour_classification.py first."
-        )
-   st.subheader("Compare All Four Tasks")
+        st.subheader("Compare All Four Tasks")
 
         summary_rows = []
 
@@ -988,7 +988,7 @@ with tab2:
 
             task_data = cv_results[
                 (cv_results["task"] == task)
-                & (~cv_results["classifier"].str.startswith("Chance"))
+                & (~cv_results["classifier"].astype(str).str.startswith("Chance"))
             ]
 
             if not task_data.empty:
@@ -1006,19 +1006,21 @@ with tab2:
                 })
 
         if summary_rows:
-
             st.dataframe(
                 pd.DataFrame(summary_rows),
                 use_container_width=True,
                 hide_index=True
             )
+        else:
+            st.warning(
+                "No non-baseline comparison results were found."
+            )
 
     else:
         st.warning(
-            "Comparison data unavailable. "
-            "Please generate cv_results.csv first."
+            "cv_results.csv was not found. Run "
+            "4_behaviour_classification.py first."
         )
-
 
 
 # ============================================================
@@ -1074,7 +1076,7 @@ with tab3:
 # TAB 5: AUDIO PREDICTION
 # ============================================================
 
-with tab5:
+with tab4:
 
     st.header("New Audio Prediction")
 
