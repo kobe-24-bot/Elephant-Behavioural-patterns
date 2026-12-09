@@ -860,56 +860,7 @@ with tab1:
     classification model.
     """)
 
-    st.markdown("#### Reports and Other Repository Files")
-
-    st.markdown("""
-    **Elephant_Behaviour_Classification_Report.pdf**
-
-    Classification-related report document included in
-    the project repository.
-
-    **Elephant_Prediction_Report.pdf**
-
-    Prediction and inference report document included
-    in the project repository.
-
-    **Project_Architecture_and_Roadmap.pdf**
-
-    Project architecture and development roadmap.
-
-    **142512.pdf**
-
-    Additional PDF material included in the repository.
-    Its contents should be checked before assigning
-    a specific scientific description.
-
-    **audio_dir/**
-
-    Sample audio files bundled for testing and demonstration.
-
-    **README.md**
-
-    Repository introduction, project information and
-    setup instructions.
-
-    **requirements.txt, requirements-app.txt,
-    requirements-classifier.txt and requirements-inference.txt**
-
-    Dependency specifications for the project and
-    associated environments.
-
-    **pyproject.toml and uv.lock**
-
-    Project configuration and dependency-lock information.
-
-    **.gitignore**
-
-    Specifies files and folders that should not be
-    tracked by Git.
-    """)
-
    
-
 # ============================================================
 # TAB 2: MODEL EVALUATION AND COMPARISONS
 # ============================================================
@@ -978,25 +929,25 @@ with tab2:
             key="evaluation_task"
         )
 
-        task_results = cv_results[
+               task_results = cv_results[
             cv_results["task"] == selected_task
         ].sort_values("macro_f1", ascending=False)
 
-      display_results = task_results.drop(
-    columns=["n", "macro_f1_sd"],
-    errors="ignore"
-)
+        display_results = task_results.drop(
+            columns=["n", "macro_f1_sd"],
+            errors="ignore"
+        )
 
-st.dataframe(
-    display_results,
-    use_container_width=True,
-    hide_index=True
-)
+        st.dataframe(
+            display_results,
+            use_container_width=True,
+            hide_index=True
+        )
 
         st.subheader("Best Model Performance")
 
         actual_models = task_results[
-            ~task_results["classifier"].str.startswith("Chance")
+            task_results["classifier"].str.startswith("Chance")
         ]
 
         if not actual_models.empty:
